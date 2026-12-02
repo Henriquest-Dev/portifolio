@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Portfólio de Henriques Stramotas</title>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+    <nav class="menu">
+        <a class="logo" href="index.html">Henriques<span>.dev</span></a>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="habilidades.html">Habilidades</a></li>
+            <li><a href="projectos.html">Projectos</a></li>
+            <li><a href="contacto.html" class="activo">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="conteudo">
+    <h1 class="titulo">Contacto</h1>
+    <p class="sub">Envie-me uma mensagem ou contacte-me pelas redes sociais.</p>
+    <hr>
+
+    <div class="contacto">
+        <form class="formulario" action="mailto:henriquestramota@gmail.com" method="post" enctype="text/plain">
+            <label for="nome">Nome</label><br>
+            <input type="text" id="nome" name="nome" required><br>
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" required><br>
+            <label for="mensagem">Mensagem</label><br>
+            <textarea id="mensagem" name="mensagem" rows="5" required></textarea><br>
+            <button type="submit">Enviar mensagem</button>
+        </form>
+
+        <div class="redes">
+            <h3>Redes sociais</h3>
+            <ul>
+                <li><a href="https://github.com/Henriquest-Dev" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a></li>
+                <li><a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+                <li><a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+                <li><a href="mailto:henriquestramota@gmail.com"><i class="fa-solid fa-envelope"></i> henriquestramota@gmail.com</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <h3 class="titulo-tabela">Horário de disponibilidade</h3>
+    <table class="tabela" border="1" align="center">
+        <thead>
+            <tr><th>Dia</th><th>Manhã</th><th>Tarde</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Segunda a Sexta</td><td>Formação</td><td>14h00 – 18h00</td></tr>
+            <tr><td>Sábado</td><td>09h00 – 12h00</td><td>14h00 – 17h00</td></tr>
+            <tr><td>Domingo</td><td>Indisponível</td><td>15h00 – 18h00</td></tr>
+            <tr><td>Feriados</td><td>Indisponível</td><td>Indisponível</td></tr>
+        </tbody>
+    </table>
+</main>
+
+<footer class="rodape">
+    <hr>
+    <p>&copy; 2026 Henriques Gedião Stramotas<br>Técnico de Suporte Informático &middot; Maputo, Moçambique</p>
+</footer>
+
+</body>
+</html>
