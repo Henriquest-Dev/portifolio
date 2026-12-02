@@ -46,7 +46,7 @@ hr { border: 0; border-top: 1px solid #e5e5e5; margin: 24px auto; max-width: 120
 }
 .tabela th { background-color: #7b2cbf; color: #ffffff; font-weight: 600; padding: 12px; text-align: center; }
 .tabela td { padding: 12px; border: 1px solid #e5e5e5; text-align: left; }
-.tabela td:last-child { text-align: center; }
+.tabela td:nth-child(3) { text-align: center; }
 
 /* Projectos */
 .grelha { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
